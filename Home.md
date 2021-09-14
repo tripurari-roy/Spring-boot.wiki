@@ -1,0 +1,1 @@
+There are different modules for this project and all modules are separate POC for individual component of spring boot.
